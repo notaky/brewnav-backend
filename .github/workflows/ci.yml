@@ -3,7 +3,9 @@ name: CI
 on:
   pull_request:
   push:
-    branches: [ main ]
+    branches-ignore:
+       - "main"
+  workflow_call:
 
 jobs:
   # 処理① rspec がオールグリーンであることをチェック

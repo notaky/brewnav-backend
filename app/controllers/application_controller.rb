@@ -16,7 +16,7 @@ class ApplicationController < ActionController::API
       return @current_anonymous_user if defined?(@current_anonymous_user)
 
       token = cookies[:anonymous_token]
-      @current_anonymous_user = 
+      @current_anonymous_user =
         if token.present?
           AnonymousUser.find_by(token_digest: Digest::SHA256.hexdigest(token))
         end

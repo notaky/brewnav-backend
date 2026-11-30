@@ -4,6 +4,7 @@ class ApplicationController < ActionController::API
   before_action :authenticate_anonymous_user!
 
   private
+
     def current_anonymous_user
       return @current_anonymous_user if defined?(@current_anonymous_user)
 

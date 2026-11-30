@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_11_30_123556) do
+ActiveRecord::Schema[8.1].define(version: 2026_11_30_145428) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -20,6 +20,21 @@ ActiveRecord::Schema[8.1].define(version: 2026_11_30_123556) do
     t.datetime "updated_at", null: false
     t.index ["token_digest"], name: "index_anonymous_users_on_token_digest", unique: true
     t.check_constraint "token_digest::text <> ''::text", name: "token_check"
+  end
+
+  create_table "recipe_steps", force: :cascade do |t|
+    t.bigint "recipe_id", null: false
+    t.integer "step_number", null: false
+    t.integer "duration", null: false
+    t.integer "water_amount", null: false
+    t.string "memo"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["recipe_id", "step_number"], name: "index_recipe_steps_on_recipe_id_and_step_number", unique: true
+    t.index ["recipe_id"], name: "index_recipe_steps_on_recipe_id"
+    t.check_constraint "duration >= 1", name: "check_recipe_steps_duration_non_negative"
+    t.check_constraint "step_number >= 1", name: "check_recipe_steps_step_number_positive"
+    t.check_constraint "water_amount >= 0", name: "check_recipe_steps_water_amount_non_negative"
   end
 
   create_table "recipes", force: :cascade do |t|
@@ -36,5 +51,6 @@ ActiveRecord::Schema[8.1].define(version: 2026_11_30_123556) do
     t.check_constraint "recipe_type::text = ANY (ARRAY['system'::character varying, 'user'::character varying]::text[])", name: "check_recipes_recipe_type_valid"
   end
 
+  add_foreign_key "recipe_steps", "recipes", on_delete: :cascade
   add_foreign_key "recipes", "anonymous_users", on_delete: :cascade
 end

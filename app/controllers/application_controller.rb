@@ -1,9 +1,15 @@
 class ApplicationController < ActionController::API
   include ActionController::Cookies
 
+  # HTTPメソッドが GET・HEAD・OPTIONSの場合はスキップする。
+  before_action :require_ajax_header, unless: -> { request.get? || request.head? || request.options? }
   before_action :authenticate_anonymous_user!
 
   private
+    # ブラウザのフォームから送れないヘッダーを必須にして、意図しない更新リクエストを防ぐ。API は同一オリジンで提供する。
+    def require_ajax_header
+      head :forbidden unless request.headers["X-Requested-With"] == "XMLHttpRequest"
+    end
 
     def current_anonymous_user
       return @current_anonymous_user if defined?(@current_anonymous_user)

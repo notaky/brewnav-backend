@@ -6,6 +6,7 @@ class ApplicationController < ActionController::API
   before_action :authenticate_anonymous_user!
 
   private
+
     # ブラウザのフォームから送れないヘッダーを必須にして、意図しない更新リクエストを防ぐ。API は同一オリジンで提供する。
     def require_ajax_header
       head :forbidden unless request.headers["X-Requested-With"] == "XMLHttpRequest"

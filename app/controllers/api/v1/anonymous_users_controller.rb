@@ -1,5 +1,10 @@
 class Api::V1::AnonymousUsersController < ApplicationController
+  skip_before_action :authenticate_anonymous_user!, only: :create
+  before_action :no_store
+
   def create
+    return head :no_content if anonymous_user_signed_in?
+    
     token = SecureRandom.urlsafe_base64(32)
     AnonymousUser.create!(token_digest: Digest::SHA256.hexdigest(token))
     cookies[:anonymous_token] = {

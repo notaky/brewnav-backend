@@ -1,5 +1,11 @@
 class Api::V1::RecipesController < ApplicationController
   before_action :no_store
+  rescue_from ActiveRecord::RecordNotFound do
+    render json: { error: "レシピが見つかりません。" }, status: :not_found
+  end
+  rescue_from ActiveRecord::RecordInvalid do
+    render json: { error: "レシピ名、説明、粉量、各工程の時間と注湯量を確認してください。" }, status: :unprocessable_content
+  end
 
   def index
     render json: Recipe.visible_to(current_anonymous_user).order(:id).as_json(only: [:id, :name, :recipe_type])

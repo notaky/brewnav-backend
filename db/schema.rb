@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_11_30_145428) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_01_075009) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -45,6 +45,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_11_30_145428) do
     t.integer "coffee_amount", null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.text "preparation", default: "", null: false
     t.index ["anonymous_user_id"], name: "index_recipes_on_anonymous_user_id"
     t.check_constraint "coffee_amount >= 1", name: "check_recipes_coffee_amount_positive"
     t.check_constraint "recipe_type::text = 'system'::text AND anonymous_user_id IS NULL OR recipe_type::text = 'user'::text AND anonymous_user_id IS NOT NULL", name: "check_recipes_anonymous_user_by_type"

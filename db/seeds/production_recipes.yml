@@ -1,0 +1,98 @@
+- name: はじめてのハンドドリップ
+  description: 蒸らしたあと、2回に分けてお湯を注ぐ基本の一杯です。
+  coffee_amount: 15
+  preparation: 中挽きの粉をフィルターに入れ、表面を平らにしてスケールをゼロにします。
+  steps:
+    - { duration: 30, water_amount: 30, memo: 粉全体を湿らせ、蒸らします。 }
+    - { duration: 40, water_amount: 100, memo: 中心から小さな円を描いて注ぎます。 }
+    - { duration: 40, water_amount: 110, memo: 同じ速さでもう一度注ぎます。 }
+    - { duration: 40, water_amount: 0, memo: お湯が落ちるのを待ちます。 }
+
+# https://jp.kurasu.kyoto/en/blogs/kurasu-journal/2016-world-brewers-cup-champion-tetsu-kasuya
+- name: 粕谷哲の4:6メソッド
+  description: 2016年World Brewers Cup優勝レシピ。最初の2投で甘みと酸味のバランスを、残りの3投で濃さを調整します。
+  coffee_amount: 20
+  preparation: HARIO V60にペーパーをセットし、粗挽きの粉を入れます。92℃のお湯を用意します。
+  steps:
+    - { duration: 45, water_amount: 50, memo: 粉全体を湿らせ、蒸らします。 }
+    - { duration: 45, water_amount: 70, memo: 円を描いて注ぎ、お湯が落ちるのを待ちます。 }
+    - { duration: 45, water_amount: 60, memo: 粉全体に注ぎ、次の合図まで待ちます。 }
+    - { duration: 45, water_amount: 60, memo: 同じ量をもう一度注ぎます。 }
+    - { duration: 30, water_amount: 60, memo: 最後のお湯を注ぎ、タイマーが終了したらドリッパーを外します。 }
+
+# https://gota.cafe/en/recipes/origami-s/origami-s-du
+- name: Jia Ning DuのORIGAMIドリップgit
+  description: 2019年World Brewers Cup優勝レシピをもとに、蒸らしを独立させず、3投で少しずつ注湯量を増やします。
+  coffee_amount: 16
+  preparation: ORIGAMIドリッパーにペーパーをセットし、中挽きの粉を入れます。94℃のお湯を用意します。
+  steps:
+    - { duration: 18, water_amount: 60, memo: 円を描きながら約10秒で注ぎ、次の合図まで待ちます。 }
+    - { duration: 38, water_amount: 80, memo: 約13秒で注ぎ、湯面が下がるのを待ちます。 }
+    - { duration: 17, water_amount: 100, memo: 円を描きながら最後のお湯を注ぎます。 }
+    - { duration: 33, water_amount: 0, memo: お湯が落ちるのを待ち、ドリッパーを外します。 }
+
+# https://pourxlab.com/brewers-cup-recipes/
+- name: Chad Wangの中心注ぎ
+  description: 2017年World Brewers Cup優勝の中心注ぎを家庭向けにアレンジ。蒸らしの湯量は50gを目安にしています。
+  coffee_amount: 15
+  preparation: 陶器のHARIO V60にペーパーと粉をセットし、92℃のお湯を用意します。
+  steps:
+    - { duration: 30, water_amount: 50, memo: 粉全体に静かに注ぎ、かき混ぜずに蒸らします。 }
+    - { duration: 90, water_amount: 200, memo: 中心に細く注ぎ続け、注ぎ終えたらお湯が落ちるのを待ちます。 }
+
+# https://pourxlab.com/brewers-cup-recipes/
+- name: Emi Fukahoriの浸漬ドリップ
+  description: 2018年World Brewers Cup優勝レシピ。バルブを開閉して、粉をお湯に浸す工程と、注ぎながら抽出する工程を組み合わせます。
+  coffee_amount: 17
+  preparation: GINAにペーパーと粉をセットし、バルブを閉じます。80℃と95℃のお湯を別々に用意します。
+  steps:
+    - { duration: 45, water_amount: 50, memo: バルブを閉じたまま80℃のお湯を注ぎ、粉を浸します。 }
+    - { duration: 60, water_amount: 100, memo: バルブを開き、95℃のお湯をゆっくり注ぎます。 }
+    - { duration: 45, water_amount: 70, memo: バルブを閉じ、80℃のお湯を注いで再び浸します。 }
+    - { duration: 25, water_amount: 0, memo: バルブを開き、抽出液をサーバーに落とします。 }
+
+# https://conicoffeelab.hatenablog.com/entry/2022/11/27/194241
+# https://pourxlab.com/brewers-cup-recipes/
+- name: Sherry Hsuの低温蒸らしドリップ
+  description: 2022年World Brewers Cup優勝レシピ。最初の1投だけ湯温を下げ、30秒間隔で4回注ぎます。最後の待ち時間を含む抽出時間は2分が目安です。
+  coffee_amount: 14
+  preparation: OREA V3にKalitaのウェーブフィルター185と粉をセットし、70℃と95℃のお湯を用意します。
+  steps:
+    - { duration: 30, water_amount: 50, memo: 70℃のお湯で粉全体を湿らせます。 }
+    - { duration: 30, water_amount: 50, memo: ここから95℃のお湯に切り替えます。 }
+    - { duration: 30, water_amount: 50, memo: 同じ量を注ぎ、次の合図まで待ちます。 }
+    - { duration: 30, water_amount: 50, memo: 最後のお湯を注ぎ、落ちきるのを待ちます。 }
+
+# https://europeancoffeetrip.com/winning-pour-over-recipe-martin-woelfl/
+- name: Martin WölflのOREAドリップ
+  description: 2024年World Brewers Cup優勝レシピ。40秒間隔で注ぎ、最後の1投で湯量を増やします。抽出終了の目安は2分20秒から2分25秒です。
+  coffee_amount: 17
+  preparation: OREA V4にFast底面とSibaristのフィルターを取り付け、粉を入れます。93℃のお湯を用意します。
+  steps:
+    - { duration: 40, water_amount: 60, memo: 粉全体に注いで蒸らします。 }
+    - { duration: 40, water_amount: 60, memo: 最初と同じ量を注ぎます。 }
+    - { duration: 40, water_amount: 50, memo: 少し量を減らして注ぎます。 }
+    - { duration: 25, water_amount: 100, memo: 残りのお湯を注ぎ、落ちきるのを待ちます。 }
+
+# https://sprudge.com/how-to-brew-coffee-like-the-2025-world-brewers-cup-champion-338576.html
+- name: George PengのMelodrip抽出
+  description: 2025年World Brewers Cup優勝レシピ。最後の1投で湯温を下げ、シャワー状に注いで粉の動きを抑えます。
+  coffee_amount: 15
+  preparation: SOLOドリッパーにペーパーと粉をセットします。注湯器具のMelodripと、96℃と80℃のお湯を用意します。
+  steps:
+    - { duration: 30, water_amount: 30, memo: 96℃のお湯で粉全体を湿らせ、蒸らします。 }
+    - { duration: 40, water_amount: 90, memo: 96℃のお湯を注ぎ、最後の注湯に向けてMelodripを準備します。 }
+    - { duration: 35, water_amount: 90, memo: Melodripを通して80℃のお湯を注ぎ、落ちきるのを待ちます。 }
+
+# https://wcc.coffee/latest-news/wbrc-winners
+# https://note.com/baristatrainer/n/naf6cb3255b9c
+# https://cupd.app/brew/hario-switch
+- name: Nas Jaafarのスイッチ式2投ドリップ
+  description: 2026年World Brewers Cup優勝レシピ。1投目はお湯を通して抽出し、2投目はバルブを閉じて粉を1分間浸します。
+  coffee_amount: 15
+  preparation: 大会ではUFOドリッパーとHARIO Switchのバルブを組み合わせています。ペーパーと中挽きの粉をセットし、バルブを開いて92℃のお湯を用意します。
+  steps:
+    - { duration: 58, water_amount: 100, memo: バルブを開いたまま円を描いて注ぎ、お湯が落ちるのを待ちます。次の合図でバルブを閉じます。 }
+    - { duration: 2, water_amount: 0, memo: バルブを閉じます。 }
+    - { duration: 60, water_amount: 100, memo: 残りのお湯を注ぎ、バルブを閉じたまま粉を浸します。 }
+    - { duration: 10, water_amount: 0, memo: バルブを開きます。10秒を目安に、抽出液が落ちきるまで待ちます。 }

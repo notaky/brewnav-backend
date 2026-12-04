@@ -1,0 +1,92 @@
+- name: はじめてのハンドドリップ
+  description: 蒸らしたあと、2回に分けてお湯を注ぐ基本の一杯です。
+  coffee_amount: 15
+  preparation: 中挽きの粉をフィルターに入れ、表面を平らにしてスケールをゼロにします。
+  steps:
+    - { duration: 30, water_amount: 30, memo: 粉全体を湿らせ、蒸らします。 }
+    - { duration: 40, water_amount: 100, memo: 中心から小さな円を描いて注ぎます。 }
+    - { duration: 40, water_amount: 110, memo: 同じ速さでもう一度注ぎます。 }
+    - { duration: 40, water_amount: 0, memo: お湯が落ちるのを待ちます。 }
+
+- name: 小さなカップの一杯
+  description: 10gの粉で少量を淹れたいときのレシピです。
+  coffee_amount: 10
+  preparation: 小さめのドリッパーに中挽きの粉を入れます。
+  steps:
+    - { duration: 25, water_amount: 20, memo: 少しずつ注いで粉を湿らせます。 }
+    - { duration: 50, water_amount: 130, memo: 湯面を低く保ちながら細く注ぎます。 }
+    - { duration: 35, water_amount: 0, memo: カップに落ちきるまで待ちます。 }
+
+- name: 朝のマグカップ
+  description: 蒸らしたあとに続けて注ぐ、大きめのマグ用のレシピです。
+  coffee_amount: 18
+  preparation: 300mL以上入るマグにドリッパーを載せ、中挽きの粉をセットします。
+  steps:
+    - { duration: 30, water_amount: 40, memo: 全体にお湯を行き渡らせます。 }
+    - { duration: 80, water_amount: 248, memo: 細い湯の流れを保って注ぎ続けます。 }
+    - { duration: 45, water_amount: 0, memo: 抽出液が落ちるのを待ちます。 }
+
+- name: 浅煎りの5投ドリップ
+  description: 同じ量のお湯を5回に分けて注ぐ、浅煎り豆向けの一杯です。
+  coffee_amount: 15
+  preparation: 浅煎りの豆を中細挽きにし、フィルターに入れます。
+  steps:
+    - { duration: 40, water_amount: 50, memo: 粉をまんべんなく湿らせて蒸らします。 }
+    - { duration: 30, water_amount: 50, memo: 中心から外へ小さな円を描きます。 }
+    - { duration: 30, water_amount: 50, memo: 同じ量を静かに注ぎます。 }
+    - { duration: 30, water_amount: 50, memo: 粉の表面に向けて注ぎます。 }
+    - { duration: 30, water_amount: 50, memo: 最後のお湯をゆっくり注ぎます。 }
+    - { duration: 35, water_amount: 0, memo: 湯面が下がるのを待ちます。 }
+
+- name: 深煎りの濃いめドリップ
+  description: 深煎りの粉を多めに使い、小さめのカップに濃く淹れます。
+  coffee_amount: 16
+  preparation: 深煎りの豆を中粗挽きにし、粉の表面をならします。
+  steps:
+    - { duration: 35, water_amount: 32, memo: 全体を湿らせて蒸らします。 }
+    - { duration: 40, water_amount: 80, memo: 中心付近に細く注ぎます。 }
+    - { duration: 35, water_amount: 80, memo: 粉を大きく動かさないように注ぎます。 }
+    - { duration: 40, water_amount: 0, memo: お湯が落ちるのを待ちます。 }
+
+- name: ふたり分のドリップ
+  description: 30gの粉でまとめて抽出し、ふたりで分けるレシピです。
+  coffee_amount: 30
+  preparation: 2杯用のドリッパーと500mL以上のサーバーを用意します。
+  steps:
+    - { duration: 40, water_amount: 60, memo: 粉全体に注いで蒸らします。 }
+    - { duration: 55, water_amount: 140, memo: 円を描きながら少しずつ注ぎます。 }
+    - { duration: 50, water_amount: 140, memo: 湯面の高さを見ながら注ぎ足します。 }
+    - { duration: 50, water_amount: 140, memo: 残りのお湯を注ぎます。 }
+    - { duration: 55, water_amount: 0, memo: 落ちきったらサーバーを軽く回して分けます。 }
+
+- name: 氷で仕上げるアイスドリップ
+  description: 氷を入れたサーバーに直接抽出するアイスコーヒーです。
+  coffee_amount: 20
+  preparation: サーバーに氷を120g入れ、粉とドリッパーを載せてからスケールをゼロにします。
+  steps:
+    - { duration: 30, water_amount: 40, memo: 粉全体を湿らせます。 }
+    - { duration: 40, water_amount: 80, memo: 粉の中心から静かに注ぎます。 }
+    - { duration: 40, water_amount: 80, memo: 残りのお湯を細く注ぎます。 }
+    - { duration: 40, water_amount: 0, memo: 落ちきったら氷と抽出液を混ぜます。 }
+
+- name: ミルクで割るドリップ
+  description: 少なめのお湯で濃く抽出し、温めたミルクと合わせます。
+  coffee_amount: 18
+  preparation: 深煎りの粉をセットし、仕上げ用に温めたミルクを100mL用意します。
+  steps:
+    - { duration: 35, water_amount: 36, memo: 粉のすみずみまで湿らせます。 }
+    - { duration: 35, water_amount: 60, memo: 中心付近にゆっくり注ぎます。 }
+    - { duration: 35, water_amount: 66, memo: 残りのお湯を注ぎます。 }
+    - { duration: 35, water_amount: 0, memo: 落ちきったらミルクを加えます。 }
+
+- name: 注ぐ練習の3投ドリップ
+  description: 60gずつ注ぎ、途中で手を止めながら湯量を合わせる練習ができます。
+  coffee_amount: 12
+  preparation: 中挽きの粉をセットし、スケールの表示を見やすい向きにします。
+  steps:
+    - { duration: 20, water_amount: 60, memo: 小さな円を描いて注ぎます。 }
+    - { duration: 20, water_amount: 0, memo: ポットを置き、粉が膨らむ様子を見ます。 }
+    - { duration: 20, water_amount: 60, memo: ひとつ前と同じ速さで注ぎます。 }
+    - { duration: 15, water_amount: 0, memo: 手を止め、湯面が下がるのを待ちます。 }
+    - { duration: 20, water_amount: 60, memo: 最後の60gを注ぎます。 }
+    - { duration: 35, water_amount: 0, memo: お湯が落ちきったらできあがりです。 }

@@ -1,11 +1,11 @@
 files = case Rails.env
-when "development"
-  %w[development_recipes.yml]
-when "production"
-  %w[production_recipes.yml]
-else
-  []
-end
+        when "development"
+          %w[development_recipes.yml]
+        when "production"
+          %w[production_recipes.yml]
+        else
+          []
+        end
 
 Recipe.transaction do
   files.each do |file|

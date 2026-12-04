@@ -21,7 +21,7 @@
     - { duration: 30, water_amount: 60, memo: 最後のお湯を注ぎ、タイマーが終了したらドリッパーを外します。 }
 
 # https://gota.cafe/en/recipes/origami-s/origami-s-du
-- name: Jia Ning DuのORIGAMIドリップgit
+- name: Jia Ning DuのORIGAMIドリップ
   description: 2019年World Brewers Cup優勝レシピをもとに、蒸らしを独立させず、3投で少しずつ注湯量を増やします。
   coffee_amount: 16
   preparation: ORIGAMIドリッパーにペーパーをセットし、中挽きの粉を入れます。94℃のお湯を用意します。

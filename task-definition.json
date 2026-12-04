@@ -51,7 +51,7 @@
     },
     {
       "name": "nginx",
-      "image": "878235034202.dkr.ecr.ap-northeast-1.amazonaws.com/calmdrip-nginx@sha256:fde21d2b2e5f205f59fc1d583022dfddca3bf7e837aae6d80cf551c98e6b2524",
+      "image": "878235034202.dkr.ecr.ap-northeast-1.amazonaws.com/calmdrip-nginx@sha256:c970eb9da976999d031de21529885b1ef884ac7dbce25fed18a62e98aeedbd64",
       "cpu": 0,
       "portMappings": [
         {

@@ -10,7 +10,7 @@ gem "bootsnap", require: false
 gem "config"
 
 # Postgresqlに接続する
-gem "pg", "~> 1.6"
+gem "pg", "~> 1.7"
 
 # pumaサーバーを使えるようにする（標準gem）
 gem "puma", ">= 5.0"
